@@ -1,7 +1,7 @@
 {
   "adapter_version": 1,
   "authority_widened": false,
-  "candidate_count": 2032,
+  "candidate_count": 2042,
   "candidate_ids": [
     "DUE::aldernia.evening-commons:2026-09-23",
     "DUE::aldernia.evening-commons:2026-09-24",
@@ -70,6 +70,7 @@
     "DUE::aldernia.evening-commons:2026-11-26",
     "DUE::aldernia.evening-commons:2026-11-27",
     "DUE::aldernia.evening-commons:2026-11-28",
+    "DUE::aldernia.evening-commons:2026-11-29",
     "DUE::aldernia.website-voice:2026-09-23",
     "DUE::aldernia.website-voice:2026-09-24",
     "DUE::aldernia.website-voice:2026-09-25",
@@ -137,6 +138,7 @@
     "DUE::aldernia.website-voice:2026-11-26",
     "DUE::aldernia.website-voice:2026-11-27",
     "DUE::aldernia.website-voice:2026-11-28",
+    "DUE::aldernia.website-voice:2026-11-29",
     "DUE::carol.availability-gate:2026-09-23",
     "DUE::carol.availability-gate:2026-09-24",
     "DUE::carol.availability-gate:2026-09-25",
@@ -204,6 +206,7 @@
     "DUE::carol.availability-gate:2026-11-26",
     "DUE::carol.availability-gate:2026-11-27",
     "DUE::carol.availability-gate:2026-11-28",
+    "DUE::carol.availability-gate:2026-11-29",
     "DUE::carol.business-opening:2026-09-23",
     "DUE::carol.business-opening:2026-09-24",
     "DUE::carol.business-opening:2026-09-25",
@@ -340,6 +343,7 @@
     "DUE::catholic.compline:2026-11-26",
     "DUE::catholic.compline:2026-11-27",
     "DUE::catholic.compline:2026-11-28",
+    "DUE::catholic.compline:2026-11-29",
     "DUE::catholic.dawn-offices:2026-09-23",
     "DUE::catholic.dawn-offices:2026-09-24",
     "DUE::catholic.dawn-offices:2026-09-25",
@@ -747,6 +751,7 @@
     "DUE::catholic.vespers:2026-11-26",
     "DUE::catholic.vespers:2026-11-27",
     "DUE::catholic.vespers:2026-11-28",
+    "DUE::catholic.vespers:2026-11-29",
     "DUE::dynasty.heartbeat:2026-09-23T06:00",
     "DUE::dynasty.heartbeat:2026-09-23T07:00",
     "DUE::dynasty.heartbeat:2026-09-23T08:00",
@@ -1898,6 +1903,11 @@
     "DUE::dynasty.heartbeat:2026-11-29T15:00",
     "DUE::dynasty.heartbeat:2026-11-29T16:00",
     "DUE::dynasty.heartbeat:2026-11-29T17:00",
+    "DUE::dynasty.heartbeat:2026-11-29T18:00",
+    "DUE::dynasty.heartbeat:2026-11-29T19:00",
+    "DUE::dynasty.heartbeat:2026-11-29T20:00",
+    "DUE::dynasty.heartbeat:2026-11-29T21:00",
+    "DUE::dynasty.heartbeat:2026-11-29T22:00",
     "DUE::government.daily-pulse:2026-09-23",
     "DUE::government.daily-pulse:2026-09-24",
     "DUE::government.daily-pulse:2026-09-25",
@@ -2042,7 +2052,7 @@
   "canonical_transport": null,
   "conflict_candidate_ids": [],
   "decision_changed": true,
-  "decision_fingerprint": "d3ca8721dad23cbb85ded78313e4102bd715c5069f8e4050348c342042791a2c",
+  "decision_fingerprint": "6896c97443dd98cfed32da47ebe19f00abefd12d553a91dc34a0ac53dcf298f7",
   "decisions": [
     {
       "candidate_id": "DUE::aldernia.evening-commons:2026-09-23",
@@ -2849,6 +2859,18 @@
       "unchanged": true
     },
     {
+      "candidate_id": "DUE::aldernia.evening-commons:2026-11-29",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
+    },
+    {
       "candidate_id": "DUE::aldernia.website-voice:2026-09-23",
       "implementation_operations": [],
       "implementation_profiles": [],
@@ -3653,6 +3675,18 @@
       "unchanged": true
     },
     {
+      "candidate_id": "DUE::aldernia.website-voice:2026-11-29",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
+    },
+    {
       "candidate_id": "DUE::carol.availability-gate:2026-09-23",
       "implementation_operations": [],
       "implementation_profiles": [],
@@ -4455,6 +4489,18 @@
       ],
       "state_class": "BLOCKED",
       "unchanged": true
+    },
+    {
+      "candidate_id": "DUE::carol.availability-gate:2026-11-29",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
     },
     {
       "candidate_id": "DUE::carol.business-opening:2026-09-23",
@@ -6087,6 +6133,18 @@
       ],
       "state_class": "BLOCKED",
       "unchanged": true
+    },
+    {
+      "candidate_id": "DUE::catholic.compline:2026-11-29",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
     },
     {
       "candidate_id": "DUE::catholic.dawn-offices:2026-09-23",
@@ -8534,7 +8592,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::catholic.sext:2026-09-23",
@@ -9350,7 +9408,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::catholic.terce:2026-09-23",
@@ -10166,7 +10224,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::catholic.vespers:2026-09-23",
@@ -10971,6 +11029,18 @@
       ],
       "state_class": "BLOCKED",
       "unchanged": true
+    },
+    {
+      "candidate_id": "DUE::catholic.vespers:2026-11-29",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
     },
     {
       "candidate_id": "DUE::dynasty.heartbeat:2026-09-23T06:00",
@@ -24686,7 +24756,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::dynasty.heartbeat:2026-11-29T10:00",
@@ -24698,7 +24768,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::dynasty.heartbeat:2026-11-29T11:00",
@@ -24710,7 +24780,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::dynasty.heartbeat:2026-11-29T12:00",
@@ -24722,7 +24792,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::dynasty.heartbeat:2026-11-29T13:00",
@@ -24734,7 +24804,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::dynasty.heartbeat:2026-11-29T14:00",
@@ -24746,7 +24816,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::dynasty.heartbeat:2026-11-29T15:00",
@@ -24758,7 +24828,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::dynasty.heartbeat:2026-11-29T16:00",
@@ -24770,10 +24840,70 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::dynasty.heartbeat:2026-11-29T17:00",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": true
+    },
+    {
+      "candidate_id": "DUE::dynasty.heartbeat:2026-11-29T18:00",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
+    },
+    {
+      "candidate_id": "DUE::dynasty.heartbeat:2026-11-29T19:00",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
+    },
+    {
+      "candidate_id": "DUE::dynasty.heartbeat:2026-11-29T20:00",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
+    },
+    {
+      "candidate_id": "DUE::dynasty.heartbeat:2026-11-29T21:00",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
+    },
+    {
+      "candidate_id": "DUE::dynasty.heartbeat:2026-11-29T22:00",
       "implementation_operations": [],
       "implementation_profiles": [],
       "implementation_route": null,
@@ -26432,7 +26562,7 @@
   "derived_state_only": true,
   "execution_performed": false,
   "external_effect": "NONE",
-  "fact_count": 2032,
+  "fact_count": 2042,
   "fact_ids": [
     "kq009-provider-gate",
     "runtime-event:aldernia.evening-commons:2026-09-23",
@@ -26502,6 +26632,7 @@
     "runtime-event:aldernia.evening-commons:2026-11-26",
     "runtime-event:aldernia.evening-commons:2026-11-27",
     "runtime-event:aldernia.evening-commons:2026-11-28",
+    "runtime-event:aldernia.evening-commons:2026-11-29",
     "runtime-event:aldernia.website-voice:2026-09-23",
     "runtime-event:aldernia.website-voice:2026-09-24",
     "runtime-event:aldernia.website-voice:2026-09-25",
@@ -26569,6 +26700,7 @@
     "runtime-event:aldernia.website-voice:2026-11-26",
     "runtime-event:aldernia.website-voice:2026-11-27",
     "runtime-event:aldernia.website-voice:2026-11-28",
+    "runtime-event:aldernia.website-voice:2026-11-29",
     "runtime-event:carol.availability-gate:2026-09-23",
     "runtime-event:carol.availability-gate:2026-09-24",
     "runtime-event:carol.availability-gate:2026-09-25",
@@ -26636,6 +26768,7 @@
     "runtime-event:carol.availability-gate:2026-11-26",
     "runtime-event:carol.availability-gate:2026-11-27",
     "runtime-event:carol.availability-gate:2026-11-28",
+    "runtime-event:carol.availability-gate:2026-11-29",
     "runtime-event:carol.business-opening:2026-09-23",
     "runtime-event:carol.business-opening:2026-09-24",
     "runtime-event:carol.business-opening:2026-09-25",
@@ -26772,6 +26905,7 @@
     "runtime-event:catholic.compline:2026-11-26",
     "runtime-event:catholic.compline:2026-11-27",
     "runtime-event:catholic.compline:2026-11-28",
+    "runtime-event:catholic.compline:2026-11-29",
     "runtime-event:catholic.dawn-offices:2026-09-23",
     "runtime-event:catholic.dawn-offices:2026-09-24",
     "runtime-event:catholic.dawn-offices:2026-09-25",
@@ -27179,6 +27313,7 @@
     "runtime-event:catholic.vespers:2026-11-26",
     "runtime-event:catholic.vespers:2026-11-27",
     "runtime-event:catholic.vespers:2026-11-28",
+    "runtime-event:catholic.vespers:2026-11-29",
     "runtime-event:dynasty.heartbeat:2026-09-23T06:00",
     "runtime-event:dynasty.heartbeat:2026-09-23T07:00",
     "runtime-event:dynasty.heartbeat:2026-09-23T08:00",
@@ -28330,6 +28465,11 @@
     "runtime-event:dynasty.heartbeat:2026-11-29T15:00",
     "runtime-event:dynasty.heartbeat:2026-11-29T16:00",
     "runtime-event:dynasty.heartbeat:2026-11-29T17:00",
+    "runtime-event:dynasty.heartbeat:2026-11-29T18:00",
+    "runtime-event:dynasty.heartbeat:2026-11-29T19:00",
+    "runtime-event:dynasty.heartbeat:2026-11-29T20:00",
+    "runtime-event:dynasty.heartbeat:2026-11-29T21:00",
+    "runtime-event:dynasty.heartbeat:2026-11-29T22:00",
     "runtime-event:government.daily-pulse:2026-09-23",
     "runtime-event:government.daily-pulse:2026-09-24",
     "runtime-event:government.daily-pulse:2026-09-25",
@@ -28469,13 +28609,13 @@
   ],
   "material_source_change": true,
   "model_called": false,
-  "observed_at": "2026-11-29T17:10:57.750730+00:00",
+  "observed_at": "2026-11-29T23:09:20.260102+00:00",
   "resolver_termination": "NO_ACTION",
-  "run_count": 332,
-  "run_id": "46288140244",
+  "run_count": 333,
+  "run_id": "46321718891",
   "schema_version": 1,
   "selected_candidate_id": null,
   "shadow_mode": true,
-  "source_fingerprint": "2c7b7fb5e33f0096b793c9dff8f3a5b3b05d8520eec001c23ae5886f22be7d7e",
+  "source_fingerprint": "a9566c9823283d7226c5697ab888475edf7bcdc926a38fdf6769fe2a1f059df3",
   "state_readback_verified": true
 }
