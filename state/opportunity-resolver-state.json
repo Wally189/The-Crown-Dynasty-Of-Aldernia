@@ -1,8 +1,8 @@
 {
   "adapter_version": 1,
-  "last_decision_fingerprint": "6ad23c810425289441fa65febc5fdd723cff547991ac262d665e63de7166cc9e",
-  "last_observed_at": "2026-12-09T15:03:46.644383+00:00",
-  "last_source_fingerprint": "ad48f4ad51cb84fd5e3461f884f31ee8139d568228346efc74503a55be0f5811",
+  "last_decision_fingerprint": "ac5bd205616969a1fad4dfa80798817d1127bf133ea74679ffb2579cfda45763",
+  "last_observed_at": "2026-12-10T05:40:12.444350+00:00",
+  "last_source_fingerprint": "51a3541b1d3f11d1ec5a9ac8700e8dc9ea72d27e619085a7c59d00cda3853fbb",
   "resolver_state": {
     "blockers": {
       "google-wif-drive-provider-access": {
@@ -481,6 +481,12 @@
         "next_review_trigger": null,
         "terminal_classification": "BLOCKED"
       },
+      "DUE::aldernia.evening-commons:2026-12-09": {
+        "candidate_id": "DUE::aldernia.evening-commons:2026-12-09",
+        "evidence_hash": "b6d321cf6927e9a2c109c5c031308708393156c60b87c1950747634e226e4997",
+        "next_review_trigger": null,
+        "terminal_classification": "BLOCKED"
+      },
       "DUE::aldernia.website-voice:2026-09-21": {
         "candidate_id": "DUE::aldernia.website-voice:2026-09-21",
         "evidence_hash": "3cd13c8968dffbf7e2597ddc7320c54e936115faa75db34762bc39c417f5ed03",
@@ -949,6 +955,12 @@
         "next_review_trigger": null,
         "terminal_classification": "BLOCKED"
       },
+      "DUE::aldernia.website-voice:2026-12-09": {
+        "candidate_id": "DUE::aldernia.website-voice:2026-12-09",
+        "evidence_hash": "d8a623274b674350632f1d2df0a994803d894c8b96b2932fd3a77f1b345bdf8c",
+        "next_review_trigger": null,
+        "terminal_classification": "BLOCKED"
+      },
       "DUE::carol.availability-gate:2026-09-21": {
         "candidate_id": "DUE::carol.availability-gate:2026-09-21",
         "evidence_hash": "90fcfe11a0be12cda3bfe3a4a8c612be651effbc85fe486c271e8d29f4044657",
@@ -1414,6 +1426,12 @@
       "DUE::carol.availability-gate:2026-12-08": {
         "candidate_id": "DUE::carol.availability-gate:2026-12-08",
         "evidence_hash": "c6bb1135da5d15b7bd6dd1b5084bdc715022c82c89fd9cbfddc24e90d3ad272d",
+        "next_review_trigger": null,
+        "terminal_classification": "BLOCKED"
+      },
+      "DUE::carol.availability-gate:2026-12-09": {
+        "candidate_id": "DUE::carol.availability-gate:2026-12-09",
+        "evidence_hash": "aab292d2f0309ee5b27502159f46ea894875572c91325d1b989f3ad31a769538",
         "next_review_trigger": null,
         "terminal_classification": "BLOCKED"
       },
@@ -2365,6 +2383,12 @@
         "next_review_trigger": null,
         "terminal_classification": "BLOCKED"
       },
+      "DUE::catholic.compline:2026-12-09": {
+        "candidate_id": "DUE::catholic.compline:2026-12-09",
+        "evidence_hash": "cfd2954271aee5c2eec6c1f4cc7023840fe674b39527d09d600c5b8692ea30f5",
+        "next_review_trigger": null,
+        "terminal_classification": "BLOCKED"
+      },
       "DUE::catholic.dawn-offices:2026-09-22": {
         "candidate_id": "DUE::catholic.dawn-offices:2026-09-22",
         "evidence_hash": "4900792343838ed2385ed1845f5d78c805034cf242652e236395416605622239",
@@ -2836,6 +2860,12 @@
       "DUE::catholic.dawn-offices:2026-12-09": {
         "candidate_id": "DUE::catholic.dawn-offices:2026-12-09",
         "evidence_hash": "fde97f23b4d576bcb804cb7bfd866812f4cd2200a0b19751ce5e61f4de128b08",
+        "next_review_trigger": null,
+        "terminal_classification": "BLOCKED"
+      },
+      "DUE::catholic.dawn-offices:2026-12-10": {
+        "candidate_id": "DUE::catholic.dawn-offices:2026-12-10",
+        "evidence_hash": "db90a16e5a087e8a3c74050d7bba694a41b7022eb569736a519dd1de475e7d5b",
         "next_review_trigger": null,
         "terminal_classification": "BLOCKED"
       },
@@ -5194,6 +5224,12 @@
       "DUE::catholic.vespers:2026-12-08": {
         "candidate_id": "DUE::catholic.vespers:2026-12-08",
         "evidence_hash": "c19e0ee3beb0ad126ba86daff09c1a7b083a9a2a0c51466afc29dc4bef425cda",
+        "next_review_trigger": null,
+        "terminal_classification": "BLOCKED"
+      },
+      "DUE::catholic.vespers:2026-12-09": {
+        "candidate_id": "DUE::catholic.vespers:2026-12-09",
+        "evidence_hash": "a979a94592eaf04b248440a2b4ca772b9bf9c6c8f960d92ef5006b90acc40478",
         "next_review_trigger": null,
         "terminal_classification": "BLOCKED"
       },
@@ -13201,6 +13237,48 @@
         "next_review_trigger": null,
         "terminal_classification": "BLOCKED"
       },
+      "DUE::dynasty.heartbeat:2026-12-09T16:00": {
+        "candidate_id": "DUE::dynasty.heartbeat:2026-12-09T16:00",
+        "evidence_hash": "c4c7f9395e88b5d0d182711fe999e4eaed3a436b73e656e886d6ffc597c750de",
+        "next_review_trigger": null,
+        "terminal_classification": "BLOCKED"
+      },
+      "DUE::dynasty.heartbeat:2026-12-09T17:00": {
+        "candidate_id": "DUE::dynasty.heartbeat:2026-12-09T17:00",
+        "evidence_hash": "48ce37d12656eebec535c16b918cfc96c6dbb194ac84dc2a3672040a8b8af3ff",
+        "next_review_trigger": null,
+        "terminal_classification": "BLOCKED"
+      },
+      "DUE::dynasty.heartbeat:2026-12-09T18:00": {
+        "candidate_id": "DUE::dynasty.heartbeat:2026-12-09T18:00",
+        "evidence_hash": "28cb1391448e5c572edfcbbd6cb044ca839221ee96053467d300565fd1c6d3b1",
+        "next_review_trigger": null,
+        "terminal_classification": "BLOCKED"
+      },
+      "DUE::dynasty.heartbeat:2026-12-09T19:00": {
+        "candidate_id": "DUE::dynasty.heartbeat:2026-12-09T19:00",
+        "evidence_hash": "ebfbc11016df8e9ba18f3d13833fd20f05090230d56631e1ee3496f7b63fedde",
+        "next_review_trigger": null,
+        "terminal_classification": "BLOCKED"
+      },
+      "DUE::dynasty.heartbeat:2026-12-09T20:00": {
+        "candidate_id": "DUE::dynasty.heartbeat:2026-12-09T20:00",
+        "evidence_hash": "e51659665d8fcefde31225672f82321fdd39c88860f84b9d1d65348a13e6b38c",
+        "next_review_trigger": null,
+        "terminal_classification": "BLOCKED"
+      },
+      "DUE::dynasty.heartbeat:2026-12-09T21:00": {
+        "candidate_id": "DUE::dynasty.heartbeat:2026-12-09T21:00",
+        "evidence_hash": "914b760a5083f2ac6537dcb7dcf293d4de8177b3202854c2a5aa3bc2a63f265d",
+        "next_review_trigger": null,
+        "terminal_classification": "BLOCKED"
+      },
+      "DUE::dynasty.heartbeat:2026-12-09T22:00": {
+        "candidate_id": "DUE::dynasty.heartbeat:2026-12-09T22:00",
+        "evidence_hash": "e4984aaf1d26031b25f5ab5ae096e791a29d5399351dbac7b5b595963d8af3f5",
+        "next_review_trigger": null,
+        "terminal_classification": "BLOCKED"
+      },
       "DUE::government.daily-pulse:2026-09-23": {
         "candidate_id": "DUE::government.daily-pulse:2026-09-23",
         "evidence_hash": "f920b6a22e20a1c3eea473013f83a0a847866de6fcb0b98408c0268d65608de3",
@@ -14158,6 +14236,6 @@
     },
     "schema_version": 1
   },
-  "run_count": 354,
+  "run_count": 355,
   "schema_version": 1
 }
