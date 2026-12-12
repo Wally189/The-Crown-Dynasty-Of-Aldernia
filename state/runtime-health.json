@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-11T11:00:17+00:00",
+  "checked_at": "2026-12-12T04:06:10+00:00",
   "detail": "Missing provider configuration: Google WIF/Drive access token",
   "normal_path_requires_king_prompt": false,
-  "pending_count": 2383,
+  "pending_count": 2401,
   "processed_event_ids": [],
   "schema_version": 1,
   "status": "PROVIDER_ACCESS_NOT_CONFIGURED"
