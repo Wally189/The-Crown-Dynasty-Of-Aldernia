@@ -1,7 +1,7 @@
 {
   "adapter_version": 1,
   "authority_widened": false,
-  "candidate_count": 2582,
+  "candidate_count": 2590,
   "candidate_ids": [
     "DUE::aldernia.evening-commons:2026-09-23",
     "DUE::aldernia.evening-commons:2026-09-24",
@@ -347,6 +347,7 @@
     "DUE::carol.business-opening:2026-12-15",
     "DUE::carol.business-opening:2026-12-16",
     "DUE::carol.business-opening:2026-12-17",
+    "DUE::carol.business-opening:2026-12-18",
     "DUE::catholic.compline:2026-09-22",
     "DUE::catholic.compline:2026-09-23",
     "DUE::catholic.compline:2026-09-24",
@@ -520,6 +521,7 @@
     "DUE::catholic.dawn-offices:2026-12-15",
     "DUE::catholic.dawn-offices:2026-12-16",
     "DUE::catholic.dawn-offices:2026-12-17",
+    "DUE::catholic.dawn-offices:2026-12-18",
     "DUE::catholic.mass-readings:2026-09-23",
     "DUE::catholic.mass-readings:2026-09-24",
     "DUE::catholic.mass-readings:2026-09-25",
@@ -606,6 +608,7 @@
     "DUE::catholic.mass-readings:2026-12-15",
     "DUE::catholic.mass-readings:2026-12-16",
     "DUE::catholic.mass-readings:2026-12-17",
+    "DUE::catholic.mass-readings:2026-12-18",
     "DUE::catholic.none:2026-09-23",
     "DUE::catholic.none:2026-09-24",
     "DUE::catholic.none:2026-09-25",
@@ -2412,6 +2415,9 @@
     "DUE::dynasty.heartbeat:2026-12-17T20:00",
     "DUE::dynasty.heartbeat:2026-12-17T21:00",
     "DUE::dynasty.heartbeat:2026-12-17T22:00",
+    "DUE::dynasty.heartbeat:2026-12-18T06:00",
+    "DUE::dynasty.heartbeat:2026-12-18T07:00",
+    "DUE::dynasty.heartbeat:2026-12-18T08:00",
     "DUE::government.daily-pulse:2026-09-23",
     "DUE::government.daily-pulse:2026-09-24",
     "DUE::government.daily-pulse:2026-09-25",
@@ -2498,6 +2504,7 @@
     "DUE::government.daily-pulse:2026-12-15",
     "DUE::government.daily-pulse:2026-12-16",
     "DUE::government.daily-pulse:2026-12-17",
+    "DUE::government.daily-pulse:2026-12-18",
     "DUE::josie.morning-news:2026-09-23",
     "DUE::josie.morning-news:2026-09-24",
     "DUE::josie.morning-news:2026-09-25",
@@ -2584,6 +2591,7 @@
     "DUE::josie.morning-news:2026-12-15",
     "DUE::josie.morning-news:2026-12-16",
     "DUE::josie.morning-news:2026-12-17",
+    "DUE::josie.morning-news:2026-12-18",
     "KQ-009"
   ],
   "canonical_fact_count": 0,
@@ -2591,8 +2599,8 @@
   "canonical_source_modified_time": null,
   "canonical_transport": null,
   "conflict_candidate_ids": [],
-  "decision_changed": false,
-  "decision_fingerprint": "e3d061588916aef9abb2e63ae9bf5bf9d48ac85c041554462c60f1365c401ac2",
+  "decision_changed": true,
+  "decision_fingerprint": "3a033aad5f7c70573b25bd6848759244bc29ad6b799b9c8b30076839910d1ef3",
   "decisions": [
     {
       "candidate_id": "DUE::aldernia.evening-commons:2026-09-23",
@@ -6723,6 +6731,18 @@
       "unchanged": true
     },
     {
+      "candidate_id": "DUE::carol.business-opening:2026-12-18",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
+    },
+    {
       "candidate_id": "DUE::catholic.compline:2026-09-22",
       "implementation_operations": [],
       "implementation_profiles": [],
@@ -8799,6 +8819,18 @@
       "unchanged": true
     },
     {
+      "candidate_id": "DUE::catholic.dawn-offices:2026-12-18",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
+    },
+    {
       "candidate_id": "DUE::catholic.mass-readings:2026-09-23",
       "implementation_operations": [],
       "implementation_profiles": [],
@@ -9829,6 +9861,18 @@
       ],
       "state_class": "BLOCKED",
       "unchanged": true
+    },
+    {
+      "candidate_id": "DUE::catholic.mass-readings:2026-12-18",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
     },
     {
       "candidate_id": "DUE::catholic.none:2026-09-23",
@@ -31503,6 +31547,42 @@
       "unchanged": true
     },
     {
+      "candidate_id": "DUE::dynasty.heartbeat:2026-12-18T06:00",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
+    },
+    {
+      "candidate_id": "DUE::dynasty.heartbeat:2026-12-18T07:00",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
+    },
+    {
+      "candidate_id": "DUE::dynasty.heartbeat:2026-12-18T08:00",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
+    },
+    {
       "candidate_id": "DUE::government.daily-pulse:2026-09-23",
       "implementation_operations": [],
       "implementation_profiles": [],
@@ -32533,6 +32613,18 @@
       ],
       "state_class": "BLOCKED",
       "unchanged": true
+    },
+    {
+      "candidate_id": "DUE::government.daily-pulse:2026-12-18",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
     },
     {
       "candidate_id": "DUE::josie.morning-news:2026-09-23",
@@ -33567,6 +33659,18 @@
       "unchanged": true
     },
     {
+      "candidate_id": "DUE::josie.morning-news:2026-12-18",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
+    },
+    {
       "candidate_id": "KQ-009",
       "implementation_operations": [],
       "implementation_profiles": [],
@@ -33582,7 +33686,7 @@
   "derived_state_only": true,
   "execution_performed": false,
   "external_effect": "NONE",
-  "fact_count": 2582,
+  "fact_count": 2590,
   "fact_ids": [
     "kq009-provider-gate",
     "runtime-event:aldernia.evening-commons:2026-09-23",
@@ -33929,6 +34033,7 @@
     "runtime-event:carol.business-opening:2026-12-15",
     "runtime-event:carol.business-opening:2026-12-16",
     "runtime-event:carol.business-opening:2026-12-17",
+    "runtime-event:carol.business-opening:2026-12-18",
     "runtime-event:catholic.compline:2026-09-22",
     "runtime-event:catholic.compline:2026-09-23",
     "runtime-event:catholic.compline:2026-09-24",
@@ -34102,6 +34207,7 @@
     "runtime-event:catholic.dawn-offices:2026-12-15",
     "runtime-event:catholic.dawn-offices:2026-12-16",
     "runtime-event:catholic.dawn-offices:2026-12-17",
+    "runtime-event:catholic.dawn-offices:2026-12-18",
     "runtime-event:catholic.mass-readings:2026-09-23",
     "runtime-event:catholic.mass-readings:2026-09-24",
     "runtime-event:catholic.mass-readings:2026-09-25",
@@ -34188,6 +34294,7 @@
     "runtime-event:catholic.mass-readings:2026-12-15",
     "runtime-event:catholic.mass-readings:2026-12-16",
     "runtime-event:catholic.mass-readings:2026-12-17",
+    "runtime-event:catholic.mass-readings:2026-12-18",
     "runtime-event:catholic.none:2026-09-23",
     "runtime-event:catholic.none:2026-09-24",
     "runtime-event:catholic.none:2026-09-25",
@@ -35994,6 +36101,9 @@
     "runtime-event:dynasty.heartbeat:2026-12-17T20:00",
     "runtime-event:dynasty.heartbeat:2026-12-17T21:00",
     "runtime-event:dynasty.heartbeat:2026-12-17T22:00",
+    "runtime-event:dynasty.heartbeat:2026-12-18T06:00",
+    "runtime-event:dynasty.heartbeat:2026-12-18T07:00",
+    "runtime-event:dynasty.heartbeat:2026-12-18T08:00",
     "runtime-event:government.daily-pulse:2026-09-23",
     "runtime-event:government.daily-pulse:2026-09-24",
     "runtime-event:government.daily-pulse:2026-09-25",
@@ -36080,6 +36190,7 @@
     "runtime-event:government.daily-pulse:2026-12-15",
     "runtime-event:government.daily-pulse:2026-12-16",
     "runtime-event:government.daily-pulse:2026-12-17",
+    "runtime-event:government.daily-pulse:2026-12-18",
     "runtime-event:josie.morning-news:2026-09-23",
     "runtime-event:josie.morning-news:2026-09-24",
     "runtime-event:josie.morning-news:2026-09-25",
@@ -36165,17 +36276,18 @@
     "runtime-event:josie.morning-news:2026-12-14",
     "runtime-event:josie.morning-news:2026-12-15",
     "runtime-event:josie.morning-news:2026-12-16",
-    "runtime-event:josie.morning-news:2026-12-17"
+    "runtime-event:josie.morning-news:2026-12-17",
+    "runtime-event:josie.morning-news:2026-12-18"
   ],
-  "material_source_change": false,
+  "material_source_change": true,
   "model_called": false,
-  "observed_at": "2026-12-18T02:41:26.039150+00:00",
+  "observed_at": "2026-12-18T08:50:53.729908+00:00",
   "resolver_termination": "NO_ACTION",
-  "run_count": 372,
-  "run_id": "50211296058",
+  "run_count": 373,
+  "run_id": "50260457962",
   "schema_version": 1,
   "selected_candidate_id": null,
   "shadow_mode": true,
-  "source_fingerprint": "6e1bb63f37b3bf152efb4e3155b8c907f735c4e3e64f1fa94fc3d75792af23ca",
+  "source_fingerprint": "93f5d48696fbf46943262eaf7e53dcf3b8619682a863f74703873832a25f1e67",
   "state_readback_verified": true
 }
