@@ -1,7 +1,7 @@
 {
   "adapter_version": 1,
   "authority_widened": false,
-  "candidate_count": 2666,
+  "candidate_count": 2671,
   "candidate_ids": [
     "DUE::aldernia.evening-commons:2026-09-23",
     "DUE::aldernia.evening-commons:2026-09-24",
@@ -180,6 +180,7 @@
     "DUE::aldernia.website-voice:2026-12-17",
     "DUE::aldernia.website-voice:2026-12-18",
     "DUE::aldernia.website-voice:2026-12-19",
+    "DUE::aldernia.website-voice:2026-12-20",
     "DUE::carol.availability-gate:2026-09-23",
     "DUE::carol.availability-gate:2026-09-24",
     "DUE::carol.availability-gate:2026-09-25",
@@ -268,6 +269,7 @@
     "DUE::carol.availability-gate:2026-12-17",
     "DUE::carol.availability-gate:2026-12-18",
     "DUE::carol.availability-gate:2026-12-19",
+    "DUE::carol.availability-gate:2026-12-20",
     "DUE::carol.business-opening:2026-09-23",
     "DUE::carol.business-opening:2026-09-24",
     "DUE::carol.business-opening:2026-09-25",
@@ -2490,6 +2492,9 @@
     "DUE::dynasty.heartbeat:2026-12-20T17:00",
     "DUE::dynasty.heartbeat:2026-12-20T18:00",
     "DUE::dynasty.heartbeat:2026-12-20T19:00",
+    "DUE::dynasty.heartbeat:2026-12-20T20:00",
+    "DUE::dynasty.heartbeat:2026-12-20T21:00",
+    "DUE::dynasty.heartbeat:2026-12-20T22:00",
     "DUE::government.daily-pulse:2026-09-23",
     "DUE::government.daily-pulse:2026-09-24",
     "DUE::government.daily-pulse:2026-09-25",
@@ -2676,7 +2681,7 @@
   "canonical_transport": null,
   "conflict_candidate_ids": [],
   "decision_changed": true,
-  "decision_fingerprint": "76650728307dc2c20e52b2eb57b422f1d9f3260d7c95b51b340dbf365e55a7a6",
+  "decision_fingerprint": "2d33de8d3c37f6105f7fb757ddb2a36ce38330bc69ffac881dc2e06df2dfaa1b",
   "decisions": [
     {
       "candidate_id": "DUE::aldernia.evening-commons:2026-09-23",
@@ -3744,7 +3749,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::aldernia.website-voice:2026-09-23",
@@ -4803,6 +4808,18 @@
       "unchanged": true
     },
     {
+      "candidate_id": "DUE::aldernia.website-voice:2026-12-20",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
+    },
+    {
       "candidate_id": "DUE::carol.availability-gate:2026-09-23",
       "implementation_operations": [],
       "implementation_profiles": [],
@@ -5857,6 +5874,18 @@
       ],
       "state_class": "BLOCKED",
       "unchanged": true
+    },
+    {
+      "candidate_id": "DUE::carol.availability-gate:2026-12-20",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
     },
     {
       "candidate_id": "DUE::carol.business-opening:2026-09-23",
@@ -14400,7 +14429,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::dynasty.heartbeat:2026-09-23T06:00",
@@ -32484,7 +32513,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::dynasty.heartbeat:2026-12-20T17:00",
@@ -32496,7 +32525,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::dynasty.heartbeat:2026-12-20T18:00",
@@ -32508,10 +32537,46 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::dynasty.heartbeat:2026-12-20T19:00",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": true
+    },
+    {
+      "candidate_id": "DUE::dynasty.heartbeat:2026-12-20T20:00",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
+    },
+    {
+      "candidate_id": "DUE::dynasty.heartbeat:2026-12-20T21:00",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
+    },
+    {
+      "candidate_id": "DUE::dynasty.heartbeat:2026-12-20T22:00",
       "implementation_operations": [],
       "implementation_profiles": [],
       "implementation_route": null,
@@ -34674,7 +34739,7 @@
   "derived_state_only": true,
   "execution_performed": false,
   "external_effect": "NONE",
-  "fact_count": 2666,
+  "fact_count": 2671,
   "fact_ids": [
     "kq009-provider-gate",
     "runtime-event:aldernia.evening-commons:2026-09-23",
@@ -34854,6 +34919,7 @@
     "runtime-event:aldernia.website-voice:2026-12-17",
     "runtime-event:aldernia.website-voice:2026-12-18",
     "runtime-event:aldernia.website-voice:2026-12-19",
+    "runtime-event:aldernia.website-voice:2026-12-20",
     "runtime-event:carol.availability-gate:2026-09-23",
     "runtime-event:carol.availability-gate:2026-09-24",
     "runtime-event:carol.availability-gate:2026-09-25",
@@ -34942,6 +35008,7 @@
     "runtime-event:carol.availability-gate:2026-12-17",
     "runtime-event:carol.availability-gate:2026-12-18",
     "runtime-event:carol.availability-gate:2026-12-19",
+    "runtime-event:carol.availability-gate:2026-12-20",
     "runtime-event:carol.business-opening:2026-09-23",
     "runtime-event:carol.business-opening:2026-09-24",
     "runtime-event:carol.business-opening:2026-09-25",
@@ -37164,6 +37231,9 @@
     "runtime-event:dynasty.heartbeat:2026-12-20T17:00",
     "runtime-event:dynasty.heartbeat:2026-12-20T18:00",
     "runtime-event:dynasty.heartbeat:2026-12-20T19:00",
+    "runtime-event:dynasty.heartbeat:2026-12-20T20:00",
+    "runtime-event:dynasty.heartbeat:2026-12-20T21:00",
+    "runtime-event:dynasty.heartbeat:2026-12-20T22:00",
     "runtime-event:government.daily-pulse:2026-09-23",
     "runtime-event:government.daily-pulse:2026-09-24",
     "runtime-event:government.daily-pulse:2026-09-25",
@@ -37345,13 +37415,13 @@
   ],
   "material_source_change": true,
   "model_called": false,
-  "observed_at": "2026-12-20T19:44:35.427134+00:00",
+  "observed_at": "2026-12-20T22:54:01.236914+00:00",
   "resolver_termination": "NO_ACTION",
-  "run_count": 386,
-  "run_id": "50671338414",
+  "run_count": 387,
+  "run_id": "50691253684",
   "schema_version": 1,
   "selected_candidate_id": null,
   "shadow_mode": true,
-  "source_fingerprint": "6b7da52b6c28f734c1e02ec248dca02f6e2079f386af79c37a579b8fce25441a",
+  "source_fingerprint": "f65fe8aa956ffde6a6006d71c1438523dc453e30ef40d90eb43cd55f0e4da471",
   "state_readback_verified": true
 }
