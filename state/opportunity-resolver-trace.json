@@ -1,7 +1,7 @@
 {
   "adapter_version": 1,
   "authority_widened": false,
-  "candidate_count": 2671,
+  "candidate_count": 2672,
   "candidate_ids": [
     "DUE::aldernia.evening-commons:2026-09-23",
     "DUE::aldernia.evening-commons:2026-09-24",
@@ -448,6 +448,7 @@
     "DUE::catholic.compline:2026-12-17",
     "DUE::catholic.compline:2026-12-18",
     "DUE::catholic.compline:2026-12-19",
+    "DUE::catholic.compline:2026-12-20",
     "DUE::catholic.dawn-offices:2026-09-23",
     "DUE::catholic.dawn-offices:2026-09-24",
     "DUE::catholic.dawn-offices:2026-09-25",
@@ -2681,7 +2682,7 @@
   "canonical_transport": null,
   "conflict_candidate_ids": [],
   "decision_changed": true,
-  "decision_fingerprint": "2d33de8d3c37f6105f7fb757ddb2a36ce38330bc69ffac881dc2e06df2dfaa1b",
+  "decision_fingerprint": "8f05c216752b84c27a2a0f9dfc5efceef915aedf5fe28eba637c56f50ed4bd96",
   "decisions": [
     {
       "candidate_id": "DUE::aldernia.evening-commons:2026-09-23",
@@ -4817,7 +4818,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::carol.availability-gate:2026-09-23",
@@ -5885,7 +5886,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::carol.business-opening:2026-09-23",
@@ -8022,6 +8023,18 @@
       ],
       "state_class": "BLOCKED",
       "unchanged": true
+    },
+    {
+      "candidate_id": "DUE::catholic.compline:2026-12-20",
+      "implementation_operations": [],
+      "implementation_profiles": [],
+      "implementation_route": null,
+      "priority_key": null,
+      "reasons": [
+        "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
+      ],
+      "state_class": "BLOCKED",
+      "unchanged": false
     },
     {
       "candidate_id": "DUE::catholic.dawn-offices:2026-09-23",
@@ -32561,7 +32574,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::dynasty.heartbeat:2026-12-20T21:00",
@@ -32573,7 +32586,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::dynasty.heartbeat:2026-12-20T22:00",
@@ -32585,7 +32598,7 @@
         "implementation synthesis exhausted authorised routes: REUSE: required model provider unavailable"
       ],
       "state_class": "BLOCKED",
-      "unchanged": false
+      "unchanged": true
     },
     {
       "candidate_id": "DUE::government.daily-pulse:2026-09-23",
@@ -34739,7 +34752,7 @@
   "derived_state_only": true,
   "execution_performed": false,
   "external_effect": "NONE",
-  "fact_count": 2671,
+  "fact_count": 2672,
   "fact_ids": [
     "kq009-provider-gate",
     "runtime-event:aldernia.evening-commons:2026-09-23",
@@ -35187,6 +35200,7 @@
     "runtime-event:catholic.compline:2026-12-17",
     "runtime-event:catholic.compline:2026-12-18",
     "runtime-event:catholic.compline:2026-12-19",
+    "runtime-event:catholic.compline:2026-12-20",
     "runtime-event:catholic.dawn-offices:2026-09-23",
     "runtime-event:catholic.dawn-offices:2026-09-24",
     "runtime-event:catholic.dawn-offices:2026-09-25",
@@ -37415,13 +37429,13 @@
   ],
   "material_source_change": true,
   "model_called": false,
-  "observed_at": "2026-12-20T22:54:01.236914+00:00",
+  "observed_at": "2026-12-21T01:48:57.878257+00:00",
   "resolver_termination": "NO_ACTION",
-  "run_count": 387,
-  "run_id": "50691253684",
+  "run_count": 388,
+  "run_id": "50709938818",
   "schema_version": 1,
   "selected_candidate_id": null,
   "shadow_mode": true,
-  "source_fingerprint": "f65fe8aa956ffde6a6006d71c1438523dc453e30ef40d90eb43cd55f0e4da471",
+  "source_fingerprint": "9a79a207d2c67771db42b543a258d06c2a7c6bda82de6e6a90e87fa6016f9a07",
   "state_readback_verified": true
 }

@@ -1,8 +1,8 @@
 {
   "adapter_version": 1,
-  "last_decision_fingerprint": "2d33de8d3c37f6105f7fb757ddb2a36ce38330bc69ffac881dc2e06df2dfaa1b",
-  "last_observed_at": "2026-12-20T22:54:01.236914+00:00",
-  "last_source_fingerprint": "f65fe8aa956ffde6a6006d71c1438523dc453e30ef40d90eb43cd55f0e4da471",
+  "last_decision_fingerprint": "8f05c216752b84c27a2a0f9dfc5efceef915aedf5fe28eba637c56f50ed4bd96",
+  "last_observed_at": "2026-12-21T01:48:57.878257+00:00",
+  "last_source_fingerprint": "9a79a207d2c67771db42b543a258d06c2a7c6bda82de6e6a90e87fa6016f9a07",
   "resolver_state": {
     "blockers": {
       "google-wif-drive-provider-access": {
@@ -2710,6 +2710,12 @@
       "DUE::catholic.compline:2026-12-19": {
         "candidate_id": "DUE::catholic.compline:2026-12-19",
         "evidence_hash": "35cf80b9afe6efb4dfa380e45d10914d133cc11217cad3f9d29875e27d3ddb25",
+        "next_review_trigger": null,
+        "terminal_classification": "BLOCKED"
+      },
+      "DUE::catholic.compline:2026-12-20": {
+        "candidate_id": "DUE::catholic.compline:2026-12-20",
+        "evidence_hash": "5e3798f798a2e62b62a47a7b25e9320f1590180372fa9efa081118685b8af6c6",
         "next_review_trigger": null,
         "terminal_classification": "BLOCKED"
       },
@@ -16204,6 +16210,6 @@
     },
     "schema_version": 1
   },
-  "run_count": 387,
+  "run_count": 388,
   "schema_version": 1
 }
