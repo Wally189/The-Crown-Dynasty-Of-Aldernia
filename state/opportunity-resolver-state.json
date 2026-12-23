@@ -1,7 +1,7 @@
 {
   "adapter_version": 1,
   "last_decision_fingerprint": "9b216dc9402c00f7d188650e5fd5484eaab089e07b6b5de06c2e132ab65d1365",
-  "last_observed_at": "2026-12-22T23:54:28.143997+00:00",
+  "last_observed_at": "2026-12-23T04:56:09.950973+00:00",
   "last_source_fingerprint": "164c66cdb9dc5729b83bae7de4528c4f4f6f8d22593fd6c14490e8ecbf924ec8",
   "resolver_state": {
     "blockers": {
@@ -16570,6 +16570,6 @@
     },
     "schema_version": 1
   },
-  "run_count": 395,
+  "run_count": 396,
   "schema_version": 1
 }
